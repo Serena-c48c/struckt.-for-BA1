@@ -1,0 +1,2 @@
+alias bcgit "pushd .; cd ~/BCGIT; git add . && git diff --cached --color=always | less -r && git commit && git pull -v && git push origin master && git push origin2 master; popd
+
